@@ -1,0 +1,11 @@
+groups:
+  - name: CPUAlerts
+    rules:
+      - alert: HighCPUUsage
+        expr: todo_app_cpu_usage > 70
+        for: 30s
+        labels:
+          severity: critical
+        annotations:
+          summary: "High CPU Usage detected"
+          description: "CPU usage is above 70% (current value: {{ $value }}%)"

@@ -1,0 +1,12 @@
+{
+  "name": "traffic-generator",
+  "version": "1.0.0",
+  "description": "Generates traffic to Todo app for testing monitoring & alerts",
+  "main": "traffic.js",
+  "scripts": {
+    "start": "node traffic.js"
+  },
+  "dependencies": {
+    "axios": "^1.6.8"
+  }
+}
